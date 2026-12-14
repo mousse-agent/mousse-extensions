@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
   "registryId": "mousse-official",
-  "catalogVersion": 9,
-  "generatedAt": "2026-12-11T04:51:31.822Z",
-  "expiresAt": "2026-12-25T04:51:31.822Z",
+  "catalogVersion": 10,
+  "generatedAt": "2026-12-14T19:15:28.003Z",
+  "expiresAt": "2026-12-28T19:15:28.003Z",
   "publishers": [
+    {
+      "id": "calur",
+      "displayName": "Calur",
+      "trustTier": "verified",
+      "verifiedDomain": "calur.app"
+    },
     {
       "id": "mousse",
       "displayName": "Mousse",
@@ -13,6 +19,53 @@
     }
   ],
   "extensions": [
+    {
+      "id": "calur.calur",
+      "publisher": "calur",
+      "name": "Calur",
+      "summary": "Read your Calur food diary and log meals, exercise and favorites from Mousse. Needs Calur Pro.",
+      "categories": [
+        "Health",
+        "Fitness"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/calur/icon.png",
+      "homepageUrl": "https://calur.app",
+      "license": "Proprietary",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-14T19:10:56.000Z",
+          "engines": {
+            "mousse": ">=0.2.1"
+          },
+          "targets": [
+            {
+              "target": "universal",
+              "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/calur-v1.0.0/calur-1.0.0-universal.mousse-ext",
+              "size": 25844,
+              "sha256": "f392f91de37377d2d7778962881b36320c24c05d78a6c1ab52cf44c031585eab",
+              "effectiveAuthority": {
+                "permissions": [
+                  "mcp:remote",
+                  "network:api.calur.app",
+                  "secrets",
+                  "skills"
+                ],
+                "localCommands": [],
+                "remoteOrigins": [
+                  "https://api.calur.app"
+                ],
+                "secretSlots": [
+                  "token"
+                ],
+                "panelCapabilities": [],
+                "summonablePanels": []
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "mousse.cal-com",
       "publisher": "mousse",
