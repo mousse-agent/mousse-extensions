@@ -1,0 +1,34 @@
+[
+  {
+    "version": "1.0.0",
+    "publishedAt": "2026-12-14T19:10:56.000Z",
+    "engines": {
+      "mousse": ">=0.2.1"
+    },
+    "targets": [
+      {
+        "target": "universal",
+        "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/calur-v1.0.0/calur-1.0.0-universal.mousse-ext",
+        "size": 25844,
+        "sha256": "f392f91de37377d2d7778962881b36320c24c05d78a6c1ab52cf44c031585eab",
+        "effectiveAuthority": {
+          "permissions": [
+            "mcp:remote",
+            "network:api.calur.app",
+            "secrets",
+            "skills"
+          ],
+          "localCommands": [],
+          "remoteOrigins": [
+            "https://api.calur.app"
+          ],
+          "secretSlots": [
+            "token"
+          ],
+          "panelCapabilities": [],
+          "summonablePanels": []
+        }
+      }
+    ]
+  }
+]

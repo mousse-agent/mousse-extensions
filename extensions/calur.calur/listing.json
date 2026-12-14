@@ -1,0 +1,11 @@
+{
+  "name": "Calur",
+  "summary": "Read your Calur food diary and log meals, exercise and favorites from Mousse. Needs Calur Pro.",
+  "categories": [
+    "Health",
+    "Fitness"
+  ],
+  "homepageUrl": "https://calur.app",
+  "license": "Proprietary",
+  "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/calur/icon.png"
+}
