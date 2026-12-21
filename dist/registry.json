@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryId": "mousse-official",
-  "catalogVersion": 12,
-  "generatedAt": "2026-12-14T20:39:05.394Z",
-  "expiresAt": "2026-12-28T20:39:05.394Z",
+  "catalogVersion": 13,
+  "generatedAt": "2026-12-21T11:40:01.293Z",
+  "expiresAt": "2027-01-04T11:40:01.293Z",
   "publishers": [
     {
       "id": "calur",
