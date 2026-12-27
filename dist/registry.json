@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryId": "mousse-official",
-  "catalogVersion": 14,
-  "generatedAt": "2026-12-27T16:14:23.134Z",
-  "expiresAt": "2027-01-10T16:14:23.134Z",
+  "catalogVersion": 15,
+  "generatedAt": "2026-12-27T18:09:50.841Z",
+  "expiresAt": "2027-01-10T18:09:50.841Z",
   "publishers": [
     {
       "id": "calur",
@@ -224,6 +224,50 @@
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
       "versions": [
+        {
+          "version": "2.2.1",
+          "publishedAt": "2026-12-27T18:09:06.424Z",
+          "engines": {
+            "mousse": ">=0.3.1-nightly.20261227.420"
+          },
+          "targets": [
+            {
+              "target": "universal",
+              "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/gmail-v2.2.1/mousse-gmail-2.2.1-universal.mousse-ext",
+              "size": 303042,
+              "sha256": "ac15e5ec0d04bec2c0e9de8f68b198783d2ee3c01db77b334200678078ec91a7",
+              "effectiveAuthority": {
+                "permissions": [
+                  "mcp:local-process",
+                  "network:gmail.googleapis.com",
+                  "network:gmailmcp.googleapis.com",
+                  "network:imap.gmail.com",
+                  "network:oauth2.googleapis.com",
+                  "network:smtp.gmail.com",
+                  "secrets",
+                  "skills"
+                ],
+                "localCommands": [
+                  {
+                    "serverId": "gmail",
+                    "target": "universal",
+                    "command": "${extensionRoot}/bin/server.mjs",
+                    "args": [],
+                    "envKeys": [
+                      "GMAIL_ACCOUNTS"
+                    ]
+                  }
+                ],
+                "remoteOrigins": [],
+                "secretSlots": [
+                  "accounts"
+                ],
+                "panelCapabilities": [],
+                "summonablePanels": []
+              }
+            }
+          ]
+        },
         {
           "version": "2.2.0",
           "publishedAt": "2026-12-27T16:11:47.172Z",
