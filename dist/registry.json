@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryId": "mousse-official",
-  "catalogVersion": 13,
-  "generatedAt": "2026-12-21T11:40:01.293Z",
-  "expiresAt": "2027-01-04T11:40:01.293Z",
+  "catalogVersion": 14,
+  "generatedAt": "2026-12-27T16:14:23.134Z",
+  "expiresAt": "2027-01-10T16:14:23.134Z",
   "publishers": [
     {
       "id": "calur",
@@ -205,7 +205,7 @@
       "id": "mousse.gmail",
       "publisher": "mousse",
       "name": "Gmail",
-      "summary": "Search, summarize, triage, draft, and send Gmail messages directly from Mousse.",
+      "summary": "Let your bots and threads read, search and write your email.",
       "categories": [
         "Communication",
         "Productivity"
@@ -224,6 +224,50 @@
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
       "versions": [
+        {
+          "version": "2.2.0",
+          "publishedAt": "2026-12-27T16:11:47.172Z",
+          "engines": {
+            "mousse": ">=0.3.1-nightly.20261227.420"
+          },
+          "targets": [
+            {
+              "target": "universal",
+              "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/gmail-v2.2.0/mousse-gmail-2.2.0-universal.mousse-ext",
+              "size": 302709,
+              "sha256": "e997bc148bf585536371f90040a95da602b9eac88bed59714e7644042cc58f99",
+              "effectiveAuthority": {
+                "permissions": [
+                  "mcp:local-process",
+                  "network:gmail.googleapis.com",
+                  "network:gmailmcp.googleapis.com",
+                  "network:imap.gmail.com",
+                  "network:oauth2.googleapis.com",
+                  "network:smtp.gmail.com",
+                  "secrets",
+                  "skills"
+                ],
+                "localCommands": [
+                  {
+                    "serverId": "gmail",
+                    "target": "universal",
+                    "command": "${extensionRoot}/bin/server.mjs",
+                    "args": [],
+                    "envKeys": [
+                      "GMAIL_ACCOUNTS"
+                    ]
+                  }
+                ],
+                "remoteOrigins": [],
+                "secretSlots": [
+                  "accounts"
+                ],
+                "panelCapabilities": [],
+                "summonablePanels": []
+              }
+            }
+          ]
+        },
         {
           "version": "1.0.1",
           "publishedAt": "2026-12-10T21:38:54.812Z",
@@ -265,7 +309,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "yanked": true
         },
         {
           "version": "1.0.0",
@@ -308,7 +353,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "yanked": true
         }
       ]
     },
