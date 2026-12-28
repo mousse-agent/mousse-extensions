@@ -7,5 +7,33 @@
   ],
   "homepageUrl": "https://calur.app",
   "license": "Proprietary",
-  "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/calur/icon.png"
+  "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/calur/icon.png",
+  "description": "Tell a bot what you ate or how you trained, and it goes in your Calur diary. Ask how you’re doing at any time.\n\nNeeds Calur Pro. Send /mousse in the Calur app to get your token.",
+  "features": [
+    {
+      "title": "Log food",
+      "detail": "It works out calories and macros for you",
+      "icon": "write"
+    },
+    {
+      "title": "Log exercise",
+      "detail": "In plain words",
+      "icon": "clock"
+    },
+    {
+      "title": "See how you’re doing",
+      "detail": "Totals for a day or a week",
+      "icon": "chart"
+    },
+    {
+      "title": "Reuse favorites",
+      "detail": "For the meals you eat often",
+      "icon": "check"
+    }
+  ],
+  "examples": [
+    "Log two eggs and toast for breakfast",
+    "How am I doing on protein this week?",
+    "Log my usual lunch"
+  ]
 }

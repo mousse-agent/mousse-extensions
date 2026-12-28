@@ -17,5 +17,33 @@
       "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/cal-com/preview-bot.png",
       "alt": "Mousse bot chat where a personal bot asks before rescheduling a Cal.com booking"
     }
+  ],
+  "description": "See who booked you, share the right link, or move a booking without opening Cal.com.\n\nWorks with Cal.com and with your own Cal.com server.",
+  "features": [
+    {
+      "title": "See your bookings",
+      "detail": "Coming up, past, cancelled or not confirmed yet",
+      "icon": "calendar"
+    },
+    {
+      "title": "Share booking links",
+      "detail": "Finds the right one, with its length",
+      "icon": "send"
+    },
+    {
+      "title": "Move or cancel",
+      "detail": "Cal.com tells the guests",
+      "icon": "clock"
+    },
+    {
+      "title": "Know when you’re free",
+      "detail": "Reads your working hours",
+      "icon": "people"
+    }
+  ],
+  "examples": [
+    "Who’s booked with me this week?",
+    "Give me my 30-minute link",
+    "Move my call with Asha to Thursday afternoon"
   ]
 }

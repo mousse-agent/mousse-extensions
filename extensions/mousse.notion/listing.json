@@ -17,5 +17,33 @@
       "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/notion/preview-bot.png",
       "alt": "Mousse bot chat where a personal bot lists the open cards on a Notion board and assigns one"
     }
+  ],
+  "description": "Find a page, get it summed up, or have your notes and tasks put in the right place.\n\nIt sees only the pages you share with it in Notion.",
+  "features": [
+    {
+      "title": "Find pages",
+      "detail": "And databases, by their title",
+      "icon": "search"
+    },
+    {
+      "title": "Read and sum up",
+      "detail": "What a page says and its properties",
+      "icon": "file"
+    },
+    {
+      "title": "Write pages",
+      "detail": "New ones, or more on a page you have",
+      "icon": "write"
+    },
+    {
+      "title": "Keep databases current",
+      "detail": "Filter rows, add new ones and change them",
+      "icon": "check"
+    }
+  ],
+  "examples": [
+    "Find my notes about the roadmap and sum them up",
+    "Save these meeting notes in my Meetings database",
+    "What is still in progress on the Projects board?"
   ]
 }

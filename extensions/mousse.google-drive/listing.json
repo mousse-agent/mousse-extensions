@@ -17,5 +17,38 @@
       "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/google-drive/preview-bot.png",
       "alt": "Mousse bot chat where a personal bot finds a lease in Google Drive, sums up what changed and saves notes next to it"
     }
+  ],
+  "description": "Find a file by what is in it, get it summed up, or have notes saved as a new doc.\n\nConnecting takes a few steps for now: you make your own Google sign-in keys and paste them in Settings.",
+  "features": [
+    {
+      "title": "Find files",
+      "detail": "By name or by what is in them, shared drives too",
+      "icon": "search"
+    },
+    {
+      "title": "Read them",
+      "detail": "Docs, Slides, Sheets and text files",
+      "icon": "file"
+    },
+    {
+      "title": "Make new ones",
+      "detail": "Notes, Google Docs and Google Sheets",
+      "icon": "write"
+    },
+    {
+      "title": "Keep folders tidy",
+      "detail": "Look through folders and make new ones",
+      "icon": "folder"
+    },
+    {
+      "title": "Your files stay put",
+      "detail": "It can’t delete, move or share them",
+      "icon": "lock"
+    }
+  ],
+  "examples": [
+    "Find the lease and tell me what changed",
+    "Sum up the planning doc in five lines",
+    "Put these notes in a new doc in the Team folder"
   ]
 }

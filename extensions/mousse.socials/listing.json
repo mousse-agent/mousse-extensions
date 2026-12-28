@@ -17,5 +17,33 @@
       "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/socials/preview-bot.png",
       "alt": "Mousse bot chat where a personal bot drafts a LinkedIn post and stops before posting it"
     }
+  ],
+  "description": "Catch up on messages and notifications, or get help with a post, on the sites you already use: WhatsApp, Instagram, X, LinkedIn, Reddit and more.\n\nIt works in Mousse’s browser, where you sign in yourself. There is no account to connect here.",
+  "features": [
+    {
+      "title": "Catch up on messages",
+      "detail": "Shows which ones need a reply",
+      "icon": "chat"
+    },
+    {
+      "title": "Sum up notifications",
+      "detail": "Mentions, replies or a long thread",
+      "icon": "bell"
+    },
+    {
+      "title": "Write posts and replies",
+      "detail": "In your own tone",
+      "icon": "write"
+    },
+    {
+      "title": "You have the last word",
+      "detail": "It asks before anything is sent or posted",
+      "icon": "check"
+    }
+  ],
+  "examples": [
+    "What needs a reply on WhatsApp?",
+    "Sum up my LinkedIn and X notifications from today",
+    "Write a short post about our new menu"
   ]
 }
