@@ -17,5 +17,33 @@
       "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/google-calendar/preview-bot.png",
       "alt": "Mousse bot chat where a personal bot reads out the day's agenda and moves a meeting in Google Calendar"
     }
+  ],
+  "description": "Ask what your day looks like, find a time that suits everyone, or have a meeting put in for you.\n\nConnecting takes a few steps for now: you make your own Google sign-in keys and paste them in Settings.",
+  "features": [
+    {
+      "title": "See your day",
+      "detail": "Meetings, overlaps and free time",
+      "icon": "calendar"
+    },
+    {
+      "title": "Find a free time",
+      "detail": "Looks at your calendars and the people you invite",
+      "icon": "clock"
+    },
+    {
+      "title": "Add and move events",
+      "detail": "With a Google Meet link if you want one",
+      "icon": "write"
+    },
+    {
+      "title": "No surprise invites",
+      "detail": "Guests hear about it only when you ask",
+      "icon": "bell"
+    }
+  ],
+  "examples": [
+    "What does my day look like?",
+    "Find 45 minutes next week when Asha and I are both free",
+    "Move my 3 pm to Friday morning"
   ]
 }
