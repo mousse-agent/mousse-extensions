@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryId": "mousse-official",
-  "catalogVersion": 16,
-  "generatedAt": "2026-12-28T07:25:14.808Z",
-  "expiresAt": "2027-01-11T07:25:14.808Z",
+  "catalogVersion": 17,
+  "generatedAt": "2026-12-28T07:39:02.863Z",
+  "expiresAt": "2027-01-11T07:39:02.863Z",
   "publishers": [
     {
       "id": "calur",
@@ -31,6 +31,34 @@
       "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/calur/icon.png",
       "homepageUrl": "https://calur.app",
       "license": "Proprietary",
+      "description": "Tell a bot what you ate or how you trained, and it goes in your Calur diary. Ask how you’re doing at any time.\n\nNeeds Calur Pro. Send /mousse in the Calur app to get your token.",
+      "features": [
+        {
+          "title": "Log food",
+          "detail": "It works out calories and macros for you",
+          "icon": "write"
+        },
+        {
+          "title": "Log exercise",
+          "detail": "In plain words",
+          "icon": "clock"
+        },
+        {
+          "title": "See how you’re doing",
+          "detail": "Totals for a day or a week",
+          "icon": "chart"
+        },
+        {
+          "title": "Reuse favorites",
+          "detail": "For the meals you eat often",
+          "icon": "check"
+        }
+      ],
+      "examples": [
+        "Log two eggs and toast for breakfast",
+        "How am I doing on protein this week?",
+        "Log my usual lunch"
+      ],
       "versions": [
         {
           "version": "1.0.1",
@@ -62,7 +90,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "notes": "Works with every version of Mousse."
         },
         {
           "version": "1.0.0",
@@ -120,6 +149,34 @@
       ],
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
+      "description": "See who booked you, share the right link, or move a booking without opening Cal.com.\n\nWorks with Cal.com and with your own Cal.com server.",
+      "features": [
+        {
+          "title": "See your bookings",
+          "detail": "Coming up, past, cancelled or not confirmed yet",
+          "icon": "calendar"
+        },
+        {
+          "title": "Share booking links",
+          "detail": "Finds the right one, with its length",
+          "icon": "send"
+        },
+        {
+          "title": "Move or cancel",
+          "detail": "Cal.com tells the guests",
+          "icon": "clock"
+        },
+        {
+          "title": "Know when you’re free",
+          "detail": "Reads your working hours",
+          "icon": "people"
+        }
+      ],
+      "examples": [
+        "Who’s booked with me this week?",
+        "Give me my 30-minute link",
+        "Move my call with Asha to Thursday afternoon"
+      ],
       "versions": [
         {
           "version": "1.0.1",
@@ -158,7 +215,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "notes": "Works with every version of Mousse."
         },
         {
           "version": "1.0.0",
@@ -462,6 +520,34 @@
       ],
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
+      "description": "Ask what your day looks like, find a time that suits everyone, or have a meeting put in for you.\n\nConnecting takes a few steps for now: you make your own Google sign-in keys and paste them in Settings.",
+      "features": [
+        {
+          "title": "See your day",
+          "detail": "Meetings, overlaps and free time",
+          "icon": "calendar"
+        },
+        {
+          "title": "Find a free time",
+          "detail": "Looks at your calendars and the people you invite",
+          "icon": "clock"
+        },
+        {
+          "title": "Add and move events",
+          "detail": "With a Google Meet link if you want one",
+          "icon": "write"
+        },
+        {
+          "title": "No surprise invites",
+          "detail": "Guests hear about it only when you ask",
+          "icon": "bell"
+        }
+      ],
+      "examples": [
+        "What does my day look like?",
+        "Find 45 minutes next week when Asha and I are both free",
+        "Move my 3 pm to Friday morning"
+      ],
       "versions": [
         {
           "version": "1.0.1",
@@ -506,7 +592,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "notes": "Works with every version of Mousse."
         },
         {
           "version": "1.0.0",
@@ -577,6 +664,39 @@
       ],
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
+      "description": "Find a file by what is in it, get it summed up, or have notes saved as a new doc.\n\nConnecting takes a few steps for now: you make your own Google sign-in keys and paste them in Settings.",
+      "features": [
+        {
+          "title": "Find files",
+          "detail": "By name or by what is in them, shared drives too",
+          "icon": "search"
+        },
+        {
+          "title": "Read them",
+          "detail": "Docs, Slides, Sheets and text files",
+          "icon": "file"
+        },
+        {
+          "title": "Make new ones",
+          "detail": "Notes, Google Docs and Google Sheets",
+          "icon": "write"
+        },
+        {
+          "title": "Keep folders tidy",
+          "detail": "Look through folders and make new ones",
+          "icon": "folder"
+        },
+        {
+          "title": "Your files stay put",
+          "detail": "It can’t delete, move or share them",
+          "icon": "lock"
+        }
+      ],
+      "examples": [
+        "Find the lease and tell me what changed",
+        "Sum up the planning doc in five lines",
+        "Put these notes in a new doc in the Team folder"
+      ],
       "versions": [
         {
           "version": "1.0.1",
@@ -621,7 +741,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "notes": "Works with every version of Mousse."
         },
         {
           "version": "1.0.0",
@@ -692,6 +813,34 @@
       ],
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
+      "description": "Find a page, get it summed up, or have your notes and tasks put in the right place.\n\nIt sees only the pages you share with it in Notion.",
+      "features": [
+        {
+          "title": "Find pages",
+          "detail": "And databases, by their title",
+          "icon": "search"
+        },
+        {
+          "title": "Read and sum up",
+          "detail": "What a page says and its properties",
+          "icon": "file"
+        },
+        {
+          "title": "Write pages",
+          "detail": "New ones, or more on a page you have",
+          "icon": "write"
+        },
+        {
+          "title": "Keep databases current",
+          "detail": "Filter rows, add new ones and change them",
+          "icon": "check"
+        }
+      ],
+      "examples": [
+        "Find my notes about the roadmap and sum them up",
+        "Save these meeting notes in my Meetings database",
+        "What is still in progress on the Projects board?"
+      ],
       "versions": [
         {
           "version": "1.0.1",
@@ -730,7 +879,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "notes": "Works with every version of Mousse."
         },
         {
           "version": "1.0.0",
@@ -795,6 +945,34 @@
       ],
       "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
       "license": "MIT",
+      "description": "Catch up on messages and notifications, or get help with a post, on the sites you already use: WhatsApp, Instagram, X, LinkedIn, Reddit and more.\n\nIt works in Mousse’s browser, where you sign in yourself. There is no account to connect here.",
+      "features": [
+        {
+          "title": "Catch up on messages",
+          "detail": "Shows which ones need a reply",
+          "icon": "chat"
+        },
+        {
+          "title": "Sum up notifications",
+          "detail": "Mentions, replies or a long thread",
+          "icon": "bell"
+        },
+        {
+          "title": "Write posts and replies",
+          "detail": "In your own tone",
+          "icon": "write"
+        },
+        {
+          "title": "You have the last word",
+          "detail": "It asks before anything is sent or posted",
+          "icon": "check"
+        }
+      ],
+      "examples": [
+        "What needs a reply on WhatsApp?",
+        "Sum up my LinkedIn and X notifications from today",
+        "Write a short post about our new menu"
+      ],
       "versions": [
         {
           "version": "1.0.1",
@@ -819,7 +997,8 @@
                 "summonablePanels": []
               }
             }
-          ]
+          ],
+          "notes": "Works with every version of Mousse."
         },
         {
           "version": "1.0.0",
