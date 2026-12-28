@@ -10,12 +10,48 @@
   "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/icon.png",
   "screenshots": [
     {
-      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/preview-thread.png",
-      "alt": "Mousse thread where the agent finds an email with the Gmail extension and saves a reply draft"
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/page-1-ask.png",
+      "alt": "Ask about your mail: a bot answers that two mails are waiting for a reply"
     },
     {
-      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/preview-bot.png",
-      "alt": "Mousse bot chat where a personal bot checks the inbox with Gmail and asks before sending a reply"
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/page-2-check.png",
+      "alt": "Check it before it goes: a reply with Send and Not now"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/page-3-accounts.png",
+      "alt": "Choose who sees what: three bots, each with its own accounts"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/gmail/page-4-connect.png",
+      "alt": "Connect with an app password: an email and an app password"
     }
+  ],
+  "description": "Ask about your inbox in plain words, get the day's mail summed up, or have a reply written for you.\n\nConnect more than one account, and choose which ones each bot and your threads may use.",
+  "features": [
+    {
+      "title": "Find and sum up",
+      "detail": "Search every account you connect",
+      "icon": "mail-search"
+    },
+    {
+      "title": "Write drafts",
+      "detail": "Saved in Gmail for you to check",
+      "icon": "write"
+    },
+    {
+      "title": "Send and reply",
+      "detail": "Also forwards mail",
+      "icon": "send"
+    },
+    {
+      "title": "Keep it tidy",
+      "detail": "Labels, spam and trash",
+      "icon": "tag"
+    }
+  ],
+  "examples": [
+    "What needs a reply today?",
+    "Find the courier's invoice and tell me the amount",
+    "Write a reply to the last mail from Asha and save it as a draft"
   ]
 }
