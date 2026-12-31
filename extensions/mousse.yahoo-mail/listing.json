@@ -1,0 +1,57 @@
+{
+  "name": "Yahoo Mail",
+  "summary": "Let your bots and threads read, search and write your Yahoo email.",
+  "categories": [
+    "Communication",
+    "Productivity"
+  ],
+  "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
+  "license": "MIT",
+  "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/icon.png",
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-1-ask.png",
+      "alt": "Ask about your mail: a bot answers that two mails are waiting for a reply"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-2-check.png",
+      "alt": "Check it before it goes: a reply with Send and Not now"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-3-accounts.png",
+      "alt": "Choose who sees what: three bots, each with its own accounts"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-4-connect.png",
+      "alt": "Connect with an app password: an email and an app password"
+    }
+  ],
+  "description": "Ask about your Yahoo inbox in plain words, get the day's mail summed up, or have a reply written for you.\n\nConnect more than one account, and choose which ones each bot and your threads may use.\n\nYou need an app password, which you make on Yahoo's security page. Yahoo doesn't offer one for every account. Not made by or connected with Yahoo.",
+  "features": [
+    {
+      "title": "Find and sum up",
+      "detail": "Search every account you connect",
+      "icon": "mail-search"
+    },
+    {
+      "title": "Write drafts",
+      "detail": "Saved in Yahoo Mail for you to check",
+      "icon": "write"
+    },
+    {
+      "title": "Send and reply",
+      "detail": "Also forwards mail",
+      "icon": "send"
+    },
+    {
+      "title": "Keep it tidy",
+      "detail": "Folders, stars, spam and trash",
+      "icon": "folder"
+    }
+  ],
+  "examples": [
+    "What needs a reply today?",
+    "Find the courier's invoice and tell me the amount",
+    "Move the newsletters from this week to a folder called Reading"
+  ]
+}
