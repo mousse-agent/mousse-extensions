@@ -9,8 +9,8 @@
       {
         "target": "universal",
         "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/yahoo-mail-v1.0.0/mousse-yahoo-mail-1.0.0-universal.mousse-ext",
-        "size": 137557,
-        "sha256": "6855a6de0a25c9dca1228799fe147e0f55ad51f6b540ffd3ce9bbd2dea89e1a9",
+        "size": 142128,
+        "sha256": "ad76cfa6aae3d1c35f218519e1c4a4ec1b173f50d5b7860dcbf212d5f94c1b8e",
         "effectiveAuthority": {
           "permissions": [
             "mcp:local-process",
