@@ -1,0 +1,44 @@
+[
+  {
+    "version": "1.0.0",
+    "publishedAt": "2026-12-31T05:22:20.000Z",
+    "engines": {
+      "mousse": ">=0.3.1-nightly.20261227.420"
+    },
+    "targets": [
+      {
+        "target": "universal",
+        "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/yahoo-mail-v1.0.0/mousse-yahoo-mail-1.0.0-universal.mousse-ext",
+        "size": 142128,
+        "sha256": "ad76cfa6aae3d1c35f218519e1c4a4ec1b173f50d5b7860dcbf212d5f94c1b8e",
+        "effectiveAuthority": {
+          "permissions": [
+            "mcp:local-process",
+            "network:imap.mail.yahoo.com",
+            "network:smtp.mail.yahoo.com",
+            "secrets",
+            "skills"
+          ],
+          "localCommands": [
+            {
+              "serverId": "yahoo-mail",
+              "target": "universal",
+              "command": "${extensionRoot}/bin/server.mjs",
+              "args": [],
+              "envKeys": [
+                "YAHOO_ACCOUNTS"
+              ]
+            }
+          ],
+          "remoteOrigins": [],
+          "secretSlots": [
+            "accounts"
+          ],
+          "panelCapabilities": [],
+          "summonablePanels": []
+        }
+      }
+    ],
+    "notes": "First release: read, search, sort, draft and send Yahoo mail."
+  }
+]
