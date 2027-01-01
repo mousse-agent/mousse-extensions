@@ -1,0 +1,41 @@
+[
+  {
+    "version": "1.0.0",
+    "publishedAt": "2027-01-01T07:40:00.000Z",
+    "engines": {
+      "mousse": ">=0.4.2"
+    },
+    "targets": [
+      {
+        "target": "universal",
+        "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/parallel-v1.0.0/mousse-parallel-1.0.0-universal.mousse-ext",
+        "size": 9136,
+        "sha256": "3d507a630de49975e40480b7e2bcf93edee6179d7ecc6e6ebee208ddda757b2a",
+        "effectiveAuthority": {
+          "permissions": [
+            "mcp:local-process",
+            "secrets"
+          ],
+          "localCommands": [
+            {
+              "serverId": "search",
+              "target": "universal",
+              "command": "${extensionRoot}/bin/parallel-search.mjs",
+              "args": [],
+              "envKeys": []
+            }
+          ],
+          "remoteOrigins": [
+            "https://api.parallel.ai"
+          ],
+          "secretSlots": [
+            "apiKeys"
+          ],
+          "panelCapabilities": [],
+          "summonablePanels": []
+        }
+      }
+    ],
+    "notes": "First release: multi-key Parallel web search with ordered failover, persistent key status, and built-in free fallback."
+  }
+]

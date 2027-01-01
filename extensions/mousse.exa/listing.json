@@ -1,0 +1,56 @@
+{
+  "name": "Exa Search",
+  "summary": "Search the web with Exa using multiple named API keys and automatic failover.",
+  "categories": [
+    "Search"
+  ],
+  "homepageUrl": "https://github.com/mousse-agent/mousse",
+  "license": "MIT",
+  "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/icon.png",
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-1-search.png",
+      "alt": "Search the web with Exa: ask in Mousse and get cited answers with their sources"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-2-failover.png",
+      "alt": "Keys run out. Your search doesn't: automatic failover to the next key or built-in free search"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-3-keys.png",
+      "alt": "Your keys, in your order: Personal, Work and Backup keys with live status and Check again"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-4-setup.png",
+      "alt": "Move a key in one click: copy your saved Exa key into Exa Search safely"
+    }
+  ],
+  "description": "Power Mousse's built-in web search with Exa. Add one or more named Exa API keys in order, and Mousse automatically moves to the next key when a budget runs out.\n\nSpent keys are remembered across threads and app restarts, and built-in keyless search can step in if every key runs out.\n\nRequires an Exa API key from exa.ai. Sends search queries to api.exa.ai. Not made by or connected with Exa.",
+  "features": [
+    {
+      "title": "Built-in web search",
+      "detail": "Powers web_search with cited answers",
+      "icon": "search"
+    },
+    {
+      "title": "Ordered API keys",
+      "detail": "Add, rename, reorder or replace named keys",
+      "icon": "lock"
+    },
+    {
+      "title": "Automatic failover",
+      "detail": "Skips spent keys and falls back to free search",
+      "icon": "globe"
+    },
+    {
+      "title": "Remembers across restarts",
+      "detail": "Checks a topped-up key again when you ask",
+      "icon": "clock"
+    }
+  ],
+  "examples": [
+    "Compare the latest Postgres 18 async I/O benchmarks and cite the primary posts",
+    "What changed in the latest TypeScript release?",
+    "Find the official release date and key specs for the new Mac Studio"
+  ]
+}

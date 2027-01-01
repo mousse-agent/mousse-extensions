@@ -1,0 +1,41 @@
+[
+  {
+    "version": "1.0.0",
+    "publishedAt": "2027-01-01T07:40:00.000Z",
+    "engines": {
+      "mousse": ">=0.4.2"
+    },
+    "targets": [
+      {
+        "target": "universal",
+        "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/exa-v1.0.0/mousse-exa-1.0.0-universal.mousse-ext",
+        "size": 10091,
+        "sha256": "ee1ff0cf7d2d4bc638fb0e803c63237f7f00cee213e9abb59500c0d517c2905c",
+        "effectiveAuthority": {
+          "permissions": [
+            "mcp:local-process",
+            "secrets"
+          ],
+          "localCommands": [
+            {
+              "serverId": "search",
+              "target": "universal",
+              "command": "${extensionRoot}/bin/exa-search.mjs",
+              "args": [],
+              "envKeys": []
+            }
+          ],
+          "remoteOrigins": [
+            "https://api.exa.ai"
+          ],
+          "secretSlots": [
+            "apiKeys"
+          ],
+          "panelCapabilities": [],
+          "summonablePanels": []
+        }
+      }
+    ],
+    "notes": "First release: multi-key Exa web search with ordered failover, persistent key status, and built-in free fallback."
+  }
+]
