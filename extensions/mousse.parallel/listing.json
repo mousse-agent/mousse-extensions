@@ -1,0 +1,56 @@
+{
+  "name": "Parallel Search",
+  "summary": "Search the web with Parallel using multiple named API keys and automatic failover.",
+  "categories": [
+    "Search"
+  ],
+  "homepageUrl": "https://github.com/mousse-agent/mousse",
+  "license": "MIT",
+  "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/icon.png",
+  "screenshots": [
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-1-search.png",
+      "alt": "Search fast, or go deep: web search in Mousse powered by Parallel with cited excerpts"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-2-failover.png",
+      "alt": "Never stuck on one key: automatic failover from Personal to Team key or built-in free search"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-3-keys.png",
+      "alt": "Line up your keys: spent keys are remembered across threads and restarts with Check again"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-4-setup.png",
+      "alt": "Add a key and search: add a named Parallel API key or move your saved key over"
+    }
+  ],
+  "description": "Power Mousse's built-in web search with Parallel. Add one or more named Parallel API keys in order, and Mousse automatically moves to the next key when a budget runs out.\n\nSpent keys are remembered across threads and app restarts, and built-in keyless search can step in if every key runs out.\n\nRequires a Parallel API key from parallel.ai. Sends search queries to api.parallel.ai. Not made by or connected with Parallel.",
+  "features": [
+    {
+      "title": "Fast or deep search",
+      "detail": "Powers web_search with grounded excerpts",
+      "icon": "search"
+    },
+    {
+      "title": "Ordered API keys",
+      "detail": "Add, rename, reorder or replace named keys",
+      "icon": "lock"
+    },
+    {
+      "title": "Automatic failover",
+      "detail": "Skips spent keys and falls back to free search",
+      "icon": "globe"
+    },
+    {
+      "title": "Remembers across restarts",
+      "detail": "Checks a topped-up key again when you ask",
+      "icon": "clock"
+    }
+  ],
+  "examples": [
+    "Summarize the latest HTTP/3 and QUIC production lessons with primary links",
+    "Find current pricing and rate limits for Cloudflare Workers",
+    "What is the latest stable release of SQLite and what changed?"
+  ]
+}
