@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "registryId": "mousse-official",
-  "catalogVersion": 18,
-  "generatedAt": "2026-12-28T12:55:44.448Z",
-  "expiresAt": "2027-01-11T12:55:44.448Z",
+  "catalogVersion": 19,
+  "generatedAt": "2027-01-01T07:46:09.023Z",
+  "expiresAt": "2027-01-15T07:46:09.023Z",
   "publishers": [
     {
       "id": "calur",
@@ -256,6 +256,105 @@
               }
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "mousse.exa",
+      "publisher": "mousse",
+      "name": "Exa Search",
+      "summary": "Search the web with Exa using multiple named API keys and automatic failover.",
+      "categories": [
+        "Search"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/icon.png",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-1-search.png",
+          "alt": "Search the web with Exa: ask in Mousse and get cited answers with their sources"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-2-failover.png",
+          "alt": "Keys run out. Your search doesn't: automatic failover to the next key or built-in free search"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-3-keys.png",
+          "alt": "Your keys, in your order: Personal, Work and Backup keys with live status and Check again"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/exa/page-4-setup.png",
+          "alt": "Move a key in one click: copy your saved Exa key into Exa Search safely"
+        }
+      ],
+      "homepageUrl": "https://github.com/mousse-agent/mousse",
+      "license": "MIT",
+      "description": "Power Mousse's built-in web search with Exa. Add one or more named Exa API keys in order, and Mousse automatically moves to the next key when a budget runs out.\n\nSpent keys are remembered across threads and app restarts, and built-in keyless search can step in if every key runs out.\n\nRequires an Exa API key from exa.ai. Sends search queries to api.exa.ai. Not made by or connected with Exa.",
+      "features": [
+        {
+          "title": "Built-in web search",
+          "detail": "Powers web_search with cited answers",
+          "icon": "search"
+        },
+        {
+          "title": "Ordered API keys",
+          "detail": "Add, rename, reorder or replace named keys",
+          "icon": "lock"
+        },
+        {
+          "title": "Automatic failover",
+          "detail": "Skips spent keys and falls back to free search",
+          "icon": "globe"
+        },
+        {
+          "title": "Remembers across restarts",
+          "detail": "Checks a topped-up key again when you ask",
+          "icon": "clock"
+        }
+      ],
+      "examples": [
+        "Compare the latest Postgres 18 async I/O benchmarks and cite the primary posts",
+        "What changed in the latest TypeScript release?",
+        "Find the official release date and key specs for the new Mac Studio"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2027-01-01T07:40:00.000Z",
+          "engines": {
+            "mousse": ">=0.4.2"
+          },
+          "targets": [
+            {
+              "target": "universal",
+              "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/exa-v1.0.0/mousse-exa-1.0.0-universal.mousse-ext",
+              "size": 10091,
+              "sha256": "ee1ff0cf7d2d4bc638fb0e803c63237f7f00cee213e9abb59500c0d517c2905c",
+              "effectiveAuthority": {
+                "permissions": [
+                  "mcp:local-process",
+                  "secrets"
+                ],
+                "localCommands": [
+                  {
+                    "serverId": "search",
+                    "target": "universal",
+                    "command": "${extensionRoot}/bin/exa-search.mjs",
+                    "args": [],
+                    "envKeys": []
+                  }
+                ],
+                "remoteOrigins": [
+                  "https://api.exa.ai"
+                ],
+                "secretSlots": [
+                  "apiKeys"
+                ],
+                "panelCapabilities": [],
+                "summonablePanels": []
+              }
+            }
+          ],
+          "notes": "First release: multi-key Exa web search with ordered failover, persistent key status, and built-in free fallback."
         }
       ]
     },
@@ -924,6 +1023,105 @@
       ]
     },
     {
+      "id": "mousse.parallel",
+      "publisher": "mousse",
+      "name": "Parallel Search",
+      "summary": "Search the web with Parallel using multiple named API keys and automatic failover.",
+      "categories": [
+        "Search"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/icon.png",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-1-search.png",
+          "alt": "Search fast, or go deep: web search in Mousse powered by Parallel with cited excerpts"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-2-failover.png",
+          "alt": "Never stuck on one key: automatic failover from Personal to Team key or built-in free search"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-3-keys.png",
+          "alt": "Line up your keys: spent keys are remembered across threads and restarts with Check again"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/parallel/page-4-setup.png",
+          "alt": "Add a key and search: add a named Parallel API key or move your saved key over"
+        }
+      ],
+      "homepageUrl": "https://github.com/mousse-agent/mousse",
+      "license": "MIT",
+      "description": "Power Mousse's built-in web search with Parallel. Add one or more named Parallel API keys in order, and Mousse automatically moves to the next key when a budget runs out.\n\nSpent keys are remembered across threads and app restarts, and built-in keyless search can step in if every key runs out.\n\nRequires a Parallel API key from parallel.ai. Sends search queries to api.parallel.ai. Not made by or connected with Parallel.",
+      "features": [
+        {
+          "title": "Fast or deep search",
+          "detail": "Powers web_search with grounded excerpts",
+          "icon": "search"
+        },
+        {
+          "title": "Ordered API keys",
+          "detail": "Add, rename, reorder or replace named keys",
+          "icon": "lock"
+        },
+        {
+          "title": "Automatic failover",
+          "detail": "Skips spent keys and falls back to free search",
+          "icon": "globe"
+        },
+        {
+          "title": "Remembers across restarts",
+          "detail": "Checks a topped-up key again when you ask",
+          "icon": "clock"
+        }
+      ],
+      "examples": [
+        "Summarize the latest HTTP/3 and QUIC production lessons with primary links",
+        "Find current pricing and rate limits for Cloudflare Workers",
+        "What is the latest stable release of SQLite and what changed?"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2027-01-01T07:40:00.000Z",
+          "engines": {
+            "mousse": ">=0.4.2"
+          },
+          "targets": [
+            {
+              "target": "universal",
+              "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/parallel-v1.0.0/mousse-parallel-1.0.0-universal.mousse-ext",
+              "size": 9136,
+              "sha256": "3d507a630de49975e40480b7e2bcf93edee6179d7ecc6e6ebee208ddda757b2a",
+              "effectiveAuthority": {
+                "permissions": [
+                  "mcp:local-process",
+                  "secrets"
+                ],
+                "localCommands": [
+                  {
+                    "serverId": "search",
+                    "target": "universal",
+                    "command": "${extensionRoot}/bin/parallel-search.mjs",
+                    "args": [],
+                    "envKeys": []
+                  }
+                ],
+                "remoteOrigins": [
+                  "https://api.parallel.ai"
+                ],
+                "secretSlots": [
+                  "apiKeys"
+                ],
+                "panelCapabilities": [],
+                "summonablePanels": []
+              }
+            }
+          ],
+          "notes": "First release: multi-key Parallel web search with ordered failover, persistent key status, and built-in free fallback."
+        }
+      ]
+    },
+    {
       "id": "mousse.socials",
       "publisher": "mousse",
       "name": "Socials",
@@ -1127,6 +1325,109 @@
               }
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "mousse.yahoo-mail",
+      "publisher": "mousse",
+      "name": "Yahoo Mail",
+      "summary": "Let your bots and threads read, search and write your Yahoo email.",
+      "categories": [
+        "Communication",
+        "Productivity"
+      ],
+      "iconUrl": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/icon.png",
+      "screenshots": [
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-1-ask.png",
+          "alt": "Ask about your mail: a bot answers that two mails are waiting for a reply"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-2-check.png",
+          "alt": "Check it before it goes: a reply with Send and Not now"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-3-accounts.png",
+          "alt": "Choose who sees what: three bots, each with its own accounts"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mousse-agent/mousse-extensions/main/assets/yahoo-mail/page-4-connect.png",
+          "alt": "Connect with an app password: an email and an app password"
+        }
+      ],
+      "homepageUrl": "https://github.com/mousse-agent/mousse-extensions",
+      "license": "MIT",
+      "description": "Ask about your Yahoo inbox in plain words, get the day's mail summed up, or have a reply written for you.\n\nConnect more than one account, and choose which ones each bot and your threads may use.\n\nYou need an app password, which you make on Yahoo's security page. Yahoo doesn't offer one for every account. Not made by or connected with Yahoo.",
+      "features": [
+        {
+          "title": "Find and sum up",
+          "detail": "Search every account you connect",
+          "icon": "mail-search"
+        },
+        {
+          "title": "Write drafts",
+          "detail": "Saved in Yahoo Mail for you to check",
+          "icon": "write"
+        },
+        {
+          "title": "Send and reply",
+          "detail": "Also forwards mail",
+          "icon": "send"
+        },
+        {
+          "title": "Keep it tidy",
+          "detail": "Folders, stars, spam and trash",
+          "icon": "folder"
+        }
+      ],
+      "examples": [
+        "What needs a reply today?",
+        "Find the courier's invoice and tell me the amount",
+        "Move the newsletters from this week to a folder called Reading"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishedAt": "2026-12-31T05:22:20.000Z",
+          "engines": {
+            "mousse": ">=0.3.1-nightly.20261227.420"
+          },
+          "targets": [
+            {
+              "target": "universal",
+              "url": "https://github.com/mousse-agent/mousse-extensions/releases/download/yahoo-mail-v1.0.0/mousse-yahoo-mail-1.0.0-universal.mousse-ext",
+              "size": 142128,
+              "sha256": "ad76cfa6aae3d1c35f218519e1c4a4ec1b173f50d5b7860dcbf212d5f94c1b8e",
+              "effectiveAuthority": {
+                "permissions": [
+                  "mcp:local-process",
+                  "network:imap.mail.yahoo.com",
+                  "network:smtp.mail.yahoo.com",
+                  "secrets",
+                  "skills"
+                ],
+                "localCommands": [
+                  {
+                    "serverId": "yahoo-mail",
+                    "target": "universal",
+                    "command": "${extensionRoot}/bin/server.mjs",
+                    "args": [],
+                    "envKeys": [
+                      "YAHOO_ACCOUNTS"
+                    ]
+                  }
+                ],
+                "remoteOrigins": [],
+                "secretSlots": [
+                  "accounts"
+                ],
+                "panelCapabilities": [],
+                "summonablePanels": []
+              }
+            }
+          ],
+          "notes": "First release: read, search, sort, draft and send Yahoo mail."
         }
       ]
     }
